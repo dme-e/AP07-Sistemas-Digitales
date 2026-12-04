@@ -2,7 +2,7 @@
 
 > Práctica de **Sistemas Digitales** sobre **UART, I2C y SPI**, usando un ESP32-WROOM-32, una OLED SSD1306 y simulación en Wokwi.
 
-Este repositorio reúne los códigos, las tablas de medición, las evidencias y el material teórico de la entrega. La organización por roles está en [`APE7-roles/`](APE7-roles/) y los archivos que se entregan están en [`APE7/`](APE7/).
+Este repositorio reúne los códigos, las tablas de medición, las evidencias y el material teórico de la entrega. Los archivos que se entregan están en [`APE7/`](APE7/) y la distribución del trabajo se resume en la sección [Roles del grupo](#roles-del-grupo).
 
 **Estado actual:** los cuatro códigos base, el esquema de Wokwi, las tablas y la respuesta gráfica de P4 están listos. Las capturas, los enlaces compartidos, las mediciones en la placa y el informe final todavía están pendientes.
 
@@ -15,28 +15,26 @@ Este repositorio reúne los códigos, las tablas de medición, las evidencias y 
 | Tablas para completar durante la sesión | [`APE7/tablas.md`](APE7/tablas.md) |
 | Figura y explicación de P4 | [`APE7/P4_trama_8N1.md`](APE7/P4_trama_8N1.md) |
 | Checklist y nombres de las evidencias | [`APE7/evidencias/README.md`](APE7/evidencias/README.md) |
-| Consigna y distribución del trabajo | [`APE7-roles/LEEME.md`](APE7-roles/LEEME.md) |
+| Distribución del trabajo | [Roles del grupo](#roles-del-grupo) |
 
 ## Estructura de la entrega
 
 ```text
 AP07-Sistemas-Digitales/
 ├── README.md
-├── APE7/
-│   ├── codigo1_uart.ino
-│   ├── codigo2_escaner.ino
-│   ├── codigo3_lcd.ino
-│   ├── codigo4_spi.ino
-│   ├── diagram.json
-│   ├── tablas.md
-│   ├── P4_trama_8N1.md
-│   ├── APE7_informe.pdf              ← pendiente
-│   └── evidencias/
-│       ├── P4_trama.png
-│       ├── P4_trama_8N1.svg
-│       └── capturas y fotos          ← pendientes
-└── APE7-roles/
-    └── guías y archivos de trabajo por integrante
+└── APE7/
+    ├── codigo1_uart.ino
+    ├── codigo2_escaner.ino
+    ├── codigo3_lcd.ino
+    ├── codigo4_spi.ino
+    ├── diagram.json
+    ├── tablas.md
+    ├── P4_trama_8N1.md
+    ├── APE7_informe.pdf              ← pendiente
+    └── evidencias/
+        ├── P4_trama.png
+        ├── P4_trama_8N1.svg
+        └── capturas y fotos          ← pendientes
 ```
 
 El nombre `codigo3_lcd.ino` se conserva porque así lo solicita la guía, pero el código está adaptado a la **OLED SSD1306 de 128×64**, no a una LCD 16×2.
