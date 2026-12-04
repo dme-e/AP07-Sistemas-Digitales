@@ -1,0 +1,7 @@
+APE 7 - Parte C: lazo SPI
+Enviado 0x41 -> recibido 0x41
+Enviado 0x55 -> recibido 0x55
+Enviado 0xAA -> recibido 0xAA
+Enviado 0x0F -> recibido 0x0F
+Enviado 0xF0 -> recibido 0xF0
+Coinciden 5 de 5 bytes

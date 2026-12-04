@@ -1,0 +1,14 @@
+APE 7 - Parte A: UART
+Transmisor a 115200 baudios, receptor a 115200 baudios
+Enviado:  Hola UNL 1
+Recibido: Hola UNL 1
+Bytes: 10 | Tiempo de envio: 911 us
+Enviado:  Hola UNL 2
+Recibido: Hola UNL 2
+Bytes: 10 | Tiempo de envio: 909 us
+Enviado:  Hola UNL 3
+Recibido: Hola UNL 3
+Bytes: 10 | Tiempo de envio: 909 us
+Enviado:  Hola UNL 4
+Recibido: Hola UNL 4
+Bytes: 10 | Tiempo de envio: 909 us
