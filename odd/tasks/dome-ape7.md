@@ -25,7 +25,7 @@ Alcance: `APE7/`, `README.md` y este seguimiento; sin push ni PR.
 - T1 — S1, S2, S4 — inline — Preparar `APE7/` con los cuatro códigos, el esquema de Wokwi, las tablas y la guía de evidencias — commit: `8948615`.
 - T2 — S1, S3 — inline — Crear la figura de la trama UART 8N1 y la explicación de P4 — commit: `c97ae8c`.
 - T3 — S1 — inline — Redactar el README principal con uso, estructura, estado y pasos siguientes — commits: `c262959`, `e357a3f`.
-- T4 — S1-S4 — inline — Verificar archivos, enlaces, figura y diff; registrar resultados y cerrar la entrega local — completado localmente; commit: pendiente.
+- T4 — S1-S4 — inline — Verificar archivos, enlaces, figura y diff; registrar resultados y cerrar la entrega local — commit de evidencia: `058a9c4`.
 
 ## Log
 
@@ -39,3 +39,4 @@ Alcance: `APE7/`, `README.md` y este seguimiento; sin push ni PR.
 - L8 — Los primeros tres commits sumaban 542 líneas de autoría, pero cada unidad quedó por debajo de 400 líneas (229, 149 y 163). Tras ajustar los enlaces del README, el diff principal quedó en 540 líneas. No se publicó ningún PR; si se decide publicar la rama acumulada, revisar su división en PRs encadenados.
 - L9 — Verificación final: 11 archivos requeridos presentes; seis copias idénticas a sus orígenes; JSON y conexiones válidos; P4 recalculada; SVG bien formado; PNG de 1600×900 inspeccionado; 18 enlaces/anclas válidos y todos los destinos de archivo versionados. `arduino-cli` no está instalado, por lo que no se compiló ningún `.ino`.
 - L10 — Se corrigieron los enlaces que dependían de la carpeta local no versionada `APE7-roles/`; commit `e357a3f`. La evaluación RDD devolvió `reviewDue: false` para los rangos evaluados: riesgo medio bajo presupuesto en los rangos con nuevos archivos ejecutables y pasivo en los cambios exclusivamente documentales.
+- L11 — La evidencia de verificación y seguimiento quedó registrada en `058a9c4`; este cierre solo documenta ese identificador.
